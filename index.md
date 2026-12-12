@@ -45,12 +45,12 @@ Mention assez bien
 
 # Projets perso
 
-### Homelab : Réseau miniature
+### Homelab : Mon réseau
 Un réseau en zones, sur du matériel Cisco.
 Objectifs : administrer au quotidien : surveiller, mettre à jour, attaquer, réparer.
 Dans un but d'apprentissage.
 
 **Baie entièrement montée, configuration pas encore commencée :** je prépare
-actuellement l'eJPT (introduction RED TEAM)
+actuellement l'eJPT (introduction red team)
 
 - **Matériel :** Cisco 2911, Cisco 2960X, Lenovo M720q, baie 19" 6U
