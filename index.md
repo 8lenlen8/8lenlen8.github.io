@@ -45,7 +45,7 @@ Mention assez bien
 
 # Projets perso
 
-### Homelab : Mon réseau
+### Homelab : reproduction réseau réel
 Un réseau en zones, sur du matériel Cisco.
 Objectifs : administrer au quotidien : surveiller, mettre à jour, attaquer, réparer.
 Dans un but d'apprentissage.
